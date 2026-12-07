@@ -1,1 +1,1 @@
-# Laboratorio-de-Instrumentaci-n-Biom-dica---Sesi-n-5
+# Laboratorio-de-Instrumentación-Biomédica---Sesión-5
